@@ -1,4 +1,8 @@
 ﻿using System;
+using Spectre.Console;
+using System;
+using System.Collections.Generic;
+using System.Text;
 
 namespace ExpenseTracker.Models
 {
