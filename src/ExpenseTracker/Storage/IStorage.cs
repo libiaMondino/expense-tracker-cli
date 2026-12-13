@@ -7,7 +7,7 @@ namespace ExpenseTracker.Storage
 {
     public interface IStorage<T> where T : class
     {
-        public void SaveJson(List<T> listItems);
-        public List<T> LoadJson();
+        void SaveJson(List<T> listItems);
+        List<T> LoadJson();
     }
 }
