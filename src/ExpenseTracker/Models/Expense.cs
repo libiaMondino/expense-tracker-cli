@@ -3,14 +3,20 @@ using Spectre.Console;
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Text.Json.Serialization;
 
 namespace ExpenseTracker.Models
 {
 	public class Expense
 	{
 		public int Id { get; set; }
+
+		[JsonInclude]
 		public string Description { get; private set; } = string.Empty;
+		
+		[JsonInclude]
 		public decimal Amount { get; private set; }
+		
 		public DateTime Date { get; set; } = DateTime.Now;
 		//public int CategoryId { get; set; } 
 
