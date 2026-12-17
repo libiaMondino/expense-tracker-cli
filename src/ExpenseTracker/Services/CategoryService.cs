@@ -11,7 +11,7 @@ namespace ExpenseTracker.Services
         private readonly IStorage<Category> _storage;
         public CategoryService(IStorage<Category> storage)
         {
-            _storage = storage;
+            _storage = storage; // Ver el tema de las rutas
         }
         public void AddCategory(string categoryName)
         {
